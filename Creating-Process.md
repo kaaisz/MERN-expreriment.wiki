@@ -90,3 +90,8 @@ Cannot GET /api/post/test
 
 # 5. Creating the user model
 
+### 1. Create `/models` directory
+### 2. Create files.
+Each file names should be Capital.
+
+[See actual code](https://github.com/suzydp/MERN-expreriment/commit/75ebeb3429c5764039cc33f27742a94547989e26)
