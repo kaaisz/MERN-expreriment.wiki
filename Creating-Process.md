@@ -1,0 +1,1 @@
+This page is for the tutorials of how to create this web app with MERN stack(MongoDB/Express/React-Redux/Node.js)
