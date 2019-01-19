@@ -95,3 +95,12 @@ Cannot GET /api/post/test
 Each file names should be Capital.
 
 [See actual code](https://github.com/suzydp/MERN-expreriment/commit/75ebeb3429c5764039cc33f27742a94547989e26)
+
+# 6. User resistoration & Postman
+
+[POSTMAN](https://www.getpostman.com/) Provides GET & POST functions for us.
+### try testing for GET in Postman
+you can try catching the data in GET requests on Postman!
+
+![Postman](https://www.dropbox.com/s/34xcb4wbto1t9an/Screenshot%202019-01-19%2006.24.34.png?dl=0)
+
