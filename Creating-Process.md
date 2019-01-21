@@ -98,9 +98,13 @@ Each file names should be Capital.
 
 # 6. User resistoration & Postman
 
-[POSTMAN](https://www.getpostman.com/) Provides GET & POST functions for us.
+[POSTMAN](https://www.getpostman.com/) Provides GET & POST (& some other) functions to us.
 ### try testing for GET in Postman
 you can try catching the data in GET requests on Postman!
 
-![Postman](https://www.dropbox.com/s/34xcb4wbto1t9an/Screenshot%202019-01-19%2006.24.34.png?dl=0)
+- install node gravatar to activate gravatar in this app
+https://github.com/emerleite/node-gravatar
 
+- write code - [See actual code](https://github.com/suzydp/MERN-expreriment/commit/5c8941ba1bf7b8da899ea1d0ed7c4a7d5ea24d4f)
+
+- be careful about some typo, matching URL with the database server
