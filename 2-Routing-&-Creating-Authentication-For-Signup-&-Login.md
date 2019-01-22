@@ -72,4 +72,68 @@ like below:
     "token": "Bearer ekjaehlrugliweurygbuiqyilrguyieuhujerhgubweghvkjnukgunukaudfvudiguyeriygqierglhrejahgutqr3wa40p23042p30i..."
 }
 ```
+*token needs to update for each time when you wanna log in
 
+# 9. Use passport-jwt to create authentication strategy
+https://github.com/themikenicholson/passport-jwt
+
+### 1. Create code
+
+[See Actual Code]()
+
+### 2. Try GET http://localhost:5000/api/users/current on Postman
+
+1. Postman should be shown `Unauthorized` when you've accessed `http://localhost:5000/api/users/current` with GET
+2. When you'll add token which generates by JWT, user information will appear on console from jwt_payload.
+
+```
+{ id: 'argbrekyguwrkugykiwurygu',
+  name: 'Kaai Suzuki',
+  avatar:
+   '//www.gravatar.com/avatar/3607b9aa298b9429120d1ee51d9a3d65?s=200&r=pg&d=mm',
+  iat: 1548117282,
+  exp: 1548120882 }
+```
+### 3. Replace code on `console.log(jwt_payload)` in `/config/passport.js`
+
+[See Actual Code](https://github.com/suzydp/MERN-expreriment/commit/f54624b9a0ac2054bdd20bd1ff85c5e25cd38273)
+
+You can see `{"msg": "Success"}` if you could successfully work GET on `/current` on Postman
+
+### 4. Replace code on `{"msg": "Success"}` in `/routes/api/users.js`
+
+[See Actual Code](https://github.com/suzydp/MERN-expreriment/commit/0d2b1fab659eb8370b27136a87303a5eb2bd57b1)
+
+You can see codes below if you could successfully work GET on `/current` on Postman
+```
+{
+    "_id": "5c460cfd425777a4a7979e44",
+    "name": "Kaai Suzuki",
+    "email": "suzydp@me.com",
+    "avatar": "//www.gravatar.com/avatar/3607b9aa298b9429120d1ee51d9a3d65?s=200&r=pg&d=mm",
+    "password": "$2a$10$gfAmchQ4BsMs4wghZ6u1B.337Ff0fgUDj1h0yl5K2JiCY4Ih.aEmq",
+    "date": "2019-01-21T18:18:37.347Z",
+    "__v": 0
+}
+```
+
+You can also specify the data by creating code like below:
+
+[See Actual Code](https://github.com/suzydp/MERN-expreriment/commit/68314654261b71275e09c00b3af3409c95dadc51)
+
+```
+res.json({
+      id: req.user.id,
+      name: req.user.name,
+      email: req.user.email,
+    });
+```
+
+You can see codes below if you could successfully work GET on `/current` on Postman
+```
+{
+    "id": "5c460cfd425777a4a7979e44",
+    "name": "Kaai Suzuki",
+    "email": "suzydp@me.com"
+}
+```
