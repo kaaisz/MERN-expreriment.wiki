@@ -155,4 +155,4 @@ Use validator.js https://github.com/chriso/validator.js
 
 You can see codes like below if you could successfully work POST on `http://localhost:5000/api/users/register` on Postman: - you should insert 'eg) name: a' in a body part
 
-[Go to Page 3 →]()
+[Go to Page 3 →](https://github.com/suzydp/MERN-expreriment/wiki/3-Route-&-Create-Profile-page)
