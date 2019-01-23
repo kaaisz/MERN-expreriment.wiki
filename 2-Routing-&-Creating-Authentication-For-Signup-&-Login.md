@@ -137,3 +137,21 @@ You can see codes below if you could successfully work GET on `/current` on Post
     "email": "suzydp@me.com"
 }
 ```
+
+# 10. Handle validation
+
+Use validator.js https://github.com/chriso/validator.js
+
+### 1. Create a validation directory and files for adding register/login rules
+```
+  validation
+     ├── login.js
+     └── register.js
+```
+
+### 2. Create code
+
+[See Actual Code]()
+
+You can see codes like below if you could successfully work POST on `http://localhost:5000/api/users/register` on Postman: - you should insert 'eg) name: a' in a body part
+
