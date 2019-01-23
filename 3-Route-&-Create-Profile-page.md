@@ -47,3 +47,35 @@ data appearance will be like below:
 }
 ```
 You can modify your data on data table on postman, also you can see how the data changes.
+
+
+You can see this data modification if the data is successfully shown
+
+```
+{
+    "social": {
+        "facebook": "https://facebook.com/suzydp"
+    },
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP"
+    ],
+    "_id": "5c47c05e2495b9c5efc9b4e2",
+    "user": {
+        "_id": "5c46f2059eae34bb397ae2f8",
+        "name": "Kaai Suzuki",
+        "avatar": "//www.gravatar.com/avatar/bbe6536b6f2a7a2abb3e6b06f0e346b5?s=200&r=pg&d=mm"
+    },
+    "handle": "kaaisuzuki",
+    "status": "Designer",
+    "experience": [],
+    "education": [],
+    "date": "2019-01-23T01:16:14.015Z",
+    "__v": 0,
+    "company": "SZDP",
+    "website": "https://suzydp.net"
+}
+```
+↑you can see the additional object data in `"user"`.
