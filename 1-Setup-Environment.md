@@ -56,4 +56,4 @@ module.exports = {
 
 [See actual code](https://github.com/suzydp/MERN-expreriment/commit/1a95f2726fe93787adbedcd40785d3f836a72164)
 
-[Go to page 2　→](https://github.com/suzydp/MERN-expreriment/wiki/2-Routing-&-Creating-Authentication-For-Signup-&-Login)
+[Go to page 2　→](https://github.com/suzydp/MERN-expreriment/wiki/2-Route-&-Create-Authentication---Signup-&-Login)
